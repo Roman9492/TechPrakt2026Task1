@@ -78,3 +78,10 @@ li.done {
   color: #999;
   background: #f5f5f5;
 }
+
+.hint {
+  text-align: center;
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 10px;
+}

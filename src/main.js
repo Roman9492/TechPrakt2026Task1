@@ -13,6 +13,10 @@ addBtn.addEventListener('click', () => {
     li.classList.toggle('done');
   });
 
+  li.addEventListener('dblclick', () => {
+    li.remove();
+  });
+
   taskList.appendChild(li);
   taskInput.value = '';
 });
